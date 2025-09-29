@@ -17,6 +17,7 @@ JustWeather is simple android app for weather forecast. The application has a ma
 
 ## Download
  - [Google Play Store](https://play.google.com/store/apps/details?id=com.jjewuz.justweather)
+ - [IzzyOnDroid](https://apt.izzysoft.de/packages/com.jjewuz.justweather)
  - [Github Releases](https://github.com/jjewuz/JustWeather/releases)
 
 ## License
